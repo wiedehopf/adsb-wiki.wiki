@@ -6,6 +6,8 @@
 - If you have questions see if anyone will answer on this discord: https://discord.gg/DxU4VG37JS
 - If you would rather use docker than shell scripts: https://sdr-enthusiasts.gitbook.io/ads-b/ /  https://discord.gg/sTf9uYF
 
+- If you would like a Raspberri pi image that has everything preinstalled, check out https://adsb.im/home
+
 ## 1. Get Raspberry Pi OS Lite / Raspbian Lite and image to the sd-card
 
 This guide also works with other Raspbian images, but there is really no need for a graphical interface.
@@ -74,6 +76,7 @@ https://github.com/wiedehopf/tar1090#tar1090
 
 - https://globe.adsb.lol/ https://github.com/adsblol/feed#bare-metal-install (don't do the docker stuff unless you're into that)
 - https://globe.adsbexchange.com/ https://github.com/ADSBexchange/feedclient (some mixed personal history here, but big network, best chance for local MLAT results)
+- For a more comprehensive list of sites you can feed (and an image form alternative to this guide: https://adsb.im/home)
 
 Should get you MLAT results on your local map if there are ModeS aircraft without ADS-B in your area and the coverage is sufficient.
 
