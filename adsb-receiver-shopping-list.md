@@ -50,6 +50,10 @@ See also the budget options which include antenna / coax / SDR in one package.
 - OR filtered LNA from uputronics, US shop: https://v3.airspy.us/product/upu-fp1090s/
 - requires enabling the biastee (https://github.com/wiedehopf/adsb-wiki/wiki/RTL-Bias-Tee)
 
+### best performance for higher price
+- Airspy mini: https://airspy.com/airspy-mini/
+- with one of the LNAs mentioned above, needs non default software: https://github.com/wiedehopf/airspy-conf
+
 ### LNA for 978 and 1090, good for use with the adsbexchange dual band antenna
 
 - https://gpio.com/collections/filtered-low-noise-amplifier/products/ads-b-dual-band-filtered-lna-978-mhz-1090-mhz
