@@ -42,7 +42,7 @@ sudo systemctl restart dump978-fa
 ### Add UAT traffic to readsb / tar1090
 
 ```
-sudo sed -i -e 's/NET_OPTIONS="--net /NET_OPTIONS="--net-connector 127.0.0.1,30978,uat_in --net/' /etc/default/readsb
+sudo sed -i -e 's/NET_OPTIONS="--net /NET_OPTIONS="--net-connector 127.0.0.1,30978,uat_in --net /' /etc/default/readsb
 ```
 
 As an alternative for combined 1090/978 traffic (only affects webinterface)
