@@ -30,8 +30,8 @@ sudo systemctl restart dump1090-fa
 ### Install dump978-fa
 
 ```
-dpkg --print-architecture | grep -qs -e armhf && URL="https://flightaware.com/adsb/piaware/files/packages/pool/piaware/f/flightaware-apt-repository/flightaware-apt-repository_1.1_all.deb"
-wget -O /tmp/piaware-repo.deb "$URL"
+
+wget -O /tmp/piaware-repo.deb https://flightaware.com/adsb/piaware/files/packages/pool/piaware/f/flightaware-apt-repository/flightaware-apt-repository_1.1_all.deb
 sudo dpkg -i piaware-repo.deb
 sudo apt update
 sudo apt install -y dump978-fa soapysdr-module-rtlsdr
