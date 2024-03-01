@@ -104,9 +104,7 @@ The planefinder feed client usually doesn't interfere, same as always: don't ins
 The steps below may look redundant, they are NOT. (there are issues with removing config files and them being not installed)
 Execute all of them!
 ```
-URL=""
-dpkg --print-architecture | grep -qs -e armhf && URL="https://flightaware.com/adsb/piaware/files/packages/pool/piaware/f/flightaware-apt-repository/flightaware-apt-repository_1.1_all.deb"
-wget -O /tmp/piaware-repo.deb "$URL"
+wget -O /tmp/piaware-repo.deb https://flightaware.com/adsb/piaware/files/packages/pool/piaware/f/flightaware-apt-repository/flightaware-apt-repository_1.2_all.deb
 sudo apt purge -y piaware-repository &>/dev/null
 sudo rm -f /etc/apt/sources.list.d/piaware-*.list
 sudo dpkg -i /tmp/piaware-repo.deb
