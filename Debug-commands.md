@@ -102,11 +102,5 @@ cat /var/log/dump1090-mutability.log
 ### Rudimentary sd-card test
 
 ```
-for i in {1..4}; do
-  sudo dd if=/dev/urandom of=/run/testFile bs=1M count=50 status=none
-  cp /run/testFile /tmp
-  sync
-  sudo echo 3 > /proc/sys/vm/drop_caches
-  diff -s /run/testFile /tmp/testFile
-done
+sudo bash -c "$(wget -O - https://github.com/wiedehopf/adsb-scripts/raw/master/simple-storage-test.sh)"
 ```
