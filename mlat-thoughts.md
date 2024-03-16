@@ -1,3 +1,22 @@
+# Bad sync / clock issues:
+
+USB extensions have the issue of often not providing enough voltage to the SDR (no matter active / passive).
+active ones can of course have other issues.
+The number one reason for MLAT synchronization issues is loss of data on USB. (wrong location configured is reason #2)
+MLAT uses the SDR sample clock derived from its oscillator.
+The sample count is NOT transferred via USB so the receiver software merely counts the samples.
+If any samples get lost from the SDR to the receiver software, the "clock" jumps.
+
+While the realtime clock can also cause issues ... and you don't want endless delay from the SDR to the mlat-client, this is not as critical as one might think without understanding the whole system.
+(i've spent a long time working on mlat-server / mlat-client so i know pretty much exactly what happens)
+The beast data contains the sample count associated with every received message, this is the timestamp the mlat-server uses to do the sync between receivers and do time of arrival calculations.
+To correlate identical messages, the system clock on the mlat-client system is used.
+This is just rough correlation and some offset / delay of maybe up to 250 ms is acceptable. (while not preferred ... and your setup will have a smaller offset)
+For the sample clock, a sudden jump of less than 1 ms is problematic. Data loss from SDR to receiver software caused by any USB issues will usually cause a rather large jump of about 50 ms (one USB data transfer for readsb / dump1090-fa).
+Such a jump will be detected by mlat-server and you will get temporarily banned from participating in MLAT calculations as your setup is deemed unreliable. FA might temporarily ban you for hours, most other aggregators typically will ban you for usually 15 minutes.
+
+# How does MLAT sync work?
+
 so first you need to synchronize the oscillators of two SDR receivers.
 because the system clock isn't nearly precise enough.
 so you just count the samples you get from the SDR, that turns into a timestamp that just starts at 0 when you start dump1090
@@ -11,32 +30,32 @@ then you have a synchronization.
 now you need at least 4 synced receivers .... and then you can calculate a position from the arrival time at the 4 receivers for any message you choose.
 suffice it to say ... it's somewhat complicated.
    
-other guy Last Thursday at 4:53 PM
+other guy:
 heh. It will take a little more time before I understand everything there. Is it way off to say that it uses signal time difference between synced receivers to geolocate aircraft?
    
-wiedehopf Last Thursday at 4:54 PM
+wiedehopf:
 no.
-and it syncs using ADS-B location messages :slight_smile:
+and it syncs using ADS-B location messages
    
-other guy Last Thursday at 4:54 PM
+other guy:
 ah
    
-wiedehopf Last Thursday at 4:55 PM
+wiedehopf:
 basically ... you know the plane location and the distance to the receiver.
 so you know the exact travel time for the message.
 you never sync with real time ... all clocks are just offsets towards each other.
    
-other guy Last Thursday at 4:56 PM
+other guy:
 So on my adsbx sync stats, it says 75 peers. Does that mean I'm synced with 75 other feeders?
    
-wiedehopf Last Thursday at 4:56 PM
+wiedehopf:
 yes.
    
-other guy Last Thursday at 4:56 PM
+other guy:
 Got it
    
-wiedehopf Last Thursday at 4:57 PM
-the sync count for each peer tells you how many commone ADS-B location message pairs you've seen.
+wiedehopf:
+the sync count for each peer tells you how many common ADS-B location message pairs you've seen.
 how much overlap there is between you so to say (in regards to ADS-B planes)
 how well you receive those ADS-B planes is also relevant obviously.
 if you only receive every 10th message from an ADS-B plane, syncing based on it will be unlikely.
