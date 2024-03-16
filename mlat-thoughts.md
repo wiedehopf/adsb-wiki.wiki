@@ -3,6 +3,7 @@
 USB extensions have the issue of often not providing enough voltage to the SDR (no matter active / passive).
 active ones can of course have other issues.
 The number one reason for MLAT synchronization issues is loss of data on USB. (wrong location configured is reason #2)
+The top reasons for USB data loss: Undervoltage or using a VM with USB passthrough (container USB passthrough is fine in 99.9% of cases)
 MLAT uses the SDR sample clock derived from its oscillator.
 The sample count is NOT transferred via USB so the receiver software merely counts the samples.
 If any samples get lost from the SDR to the receiver software, the "clock" jumps.
