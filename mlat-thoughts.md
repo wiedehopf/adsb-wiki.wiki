@@ -1,20 +1,25 @@
 # Bad sync / clock issues:
 
 USB extensions have the issue of often not providing enough voltage to the SDR (no matter active / passive).
-active ones can of course have other issues.
+Active USB extensions can have data issues as well.
+
 The number one reason for MLAT synchronization issues is loss of data on USB. (wrong location configured is reason #2)
 
 The top reasons for USB data loss: Undervoltage or using a VM with USB passthrough (container USB passthrough is fine in 99.9% of cases)
 
 MLAT uses the SDR sample clock derived from its oscillator.
+
 The sample count is NOT transferred via USB so the receiver software merely counts the samples.
 If any samples get lost from the SDR to the receiver software, the "clock" jumps.
 
 While the realtime clock can also cause issues ... and you don't want endless delay from the SDR to the mlat-client, this is not as critical as one might think without understanding the whole system.
+
 (i've spent a long time working on mlat-server / mlat-client so i know pretty much exactly what happens)
 The beast data contains the sample count associated with every received message, this is the timestamp the mlat-server uses to do the sync between receivers and do time of arrival calculations.
+
 To correlate identical messages, the system clock on the mlat-client system is used.
 This is just rough correlation and some offset / delay of maybe up to 250 ms is acceptable. (while not preferred ... and your setup will have a smaller offset)
+
 For the sample clock, a sudden jump of less than 1 ms is problematic. Data loss from SDR to receiver software caused by any USB issues will usually cause a rather large jump of about 50 ms (one USB data transfer for readsb / dump1090-fa).
 Such a jump will be detected by mlat-server and you will get temporarily banned from participating in MLAT calculations as your setup is deemed unreliable. FA might temporarily ban you for hours, most other aggregators typically will ban you for usually 15 minutes.
 
