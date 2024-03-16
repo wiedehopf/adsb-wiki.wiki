@@ -12,9 +12,8 @@ MLAT uses the SDR sample clock derived from its oscillator.
 The sample count is NOT transferred via USB so the receiver software merely counts the samples.
 If any samples get lost from the SDR to the receiver software, the "clock" jumps.
 
-While the realtime clock can also cause issues ... and you don't want endless delay from the SDR to the mlat-client, this is not as critical as one might think without understanding the whole system.
+While the realtime clock can also cause issues ... and you don't want endless delay from the SDR to the mlat-client, this is not as critical as one might think without understanding the whole system. (i've spent a long time working on mlat-server / mlat-client so i know pretty much exactly what happens)
 
-(i've spent a long time working on mlat-server / mlat-client so i know pretty much exactly what happens)
 The beast data contains the sample count associated with every received message, this is the timestamp the mlat-server uses to do the sync between receivers and do time of arrival calculations.
 
 To correlate identical messages, the system clock on the mlat-client system is used.
