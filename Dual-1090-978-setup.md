@@ -32,6 +32,8 @@ sudo systemctl restart dump1090-fa
 ```
 
 wget -O /tmp/piaware-repo.deb https://flightaware.com/adsb/piaware/files/packages/pool/piaware/f/flightaware-apt-repository/flightaware-apt-repository_1.2_all.deb
+sudo apt purge -y piaware-repository &>/dev/null
+sudo rm -f /etc/apt/sources.list.d/piaware-*.list
 sudo dpkg -i /tmp/piaware-repo.deb
 sudo apt update
 sudo apt install -y dump978-fa soapysdr-module-rtlsdr
