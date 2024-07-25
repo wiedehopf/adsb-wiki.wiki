@@ -3,6 +3,7 @@ apt install inotify-tools
 ```
 
 ```
+echo 128000 > /proc/sys/fs/inotify/max_user_watches
 stdbuf -oL -eL inotifywait -r -m /etc /opt /root /home /usr /lib /boot /var 2>&1 | stdbuf -oL grep -v -e OPEN -e NOWRITE -e ACCESS -e /exclude_dir
 ```
 
