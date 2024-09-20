@@ -32,9 +32,12 @@ See also the budget options which include antenna / coax / SDR in one package.
 - https://www.amazon.de/dp/B07S8V44VK
 
 ### USB rtl-sdr compatible receiver choices:
+- possibly hit and miss: https://aliexpress.com/item/1005005466363998.html
+- https://store.airplanes.live/products/airplanes-liive-premium-1090-ads-b-filtered-sdr-with-pre-amp
+- https://www.amazon.com/ADSBexchange-com-RTL2832U-Antenna-Software-Industrial/dp/B09F2ND4R6
 - Blue FA pro stick from here: https://www.amazon.com/dp/B01M7REJJW
 - consider adding the FA filter to the FA pro stick (solves interference issues): https://www.amazon.com/ADS-B-Dual-1090-Band-Pass-Filter/dp/B010GBQXK8
-- Green AirNav stick from here: https://www.radarbox24.com/store
+- Green AirNav stick (apparently higher failure rate): https://www.radarbox24.com/store
 - RTL-SDR Blog V3 from here: https://www.rtl-sdr.com/buy-rtl-sdr-dvb-t-dongles/ or here https://www.amazon.com/dp/B0129EBDS2
 
 ### combo of antenna / coax / SDR, not bad
