@@ -1,0 +1,1 @@
+See https://github.com/wiedehopf/adsb-wiki/wiki/adsb-receiver-shopping-list
