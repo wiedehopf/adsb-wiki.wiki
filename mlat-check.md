@@ -1,9 +1,15 @@
-Please answer the following questions about your setup:
+Please check each of these points carefully:
 
-- Computer? (RPi3,RPi4,x86_64)
 - SDR brand and type (link to where you bought it will do)
-- Virtualization / VM?
-- Other devices connected via USB?
-- checked for undervoltage in dmesg? `dmesg | grep -i voltage` (no result is good)
-- SDR connected via USB extension?
+- Other devices connected via USB? --> remove them and check if that fixes the issue
+- checked for undervoltage in dmesg? `dmesg | grep -i voltage` (no result is good) --> if there is undervoltage, replace with original pi powersupply
+- SDR connected via USB extension (voltage drop on USB extension)? --> try without if possible
 - Double-checked configured location?
+- Virtualization / VM? --> hard to fix without pci passthrough instead of USB passthrough
+
+RPi3 or rpi zero 2:
+- easily overloaded, test if feeding only 1 or 2 aggregators fixes the MLAT issue
+- when using docker: disable healtchecks
+
+rpi zero or rpi 1 / 2:
+- mostly out of luck
