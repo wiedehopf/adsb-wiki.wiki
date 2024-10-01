@@ -115,6 +115,11 @@ sudo apt install -y piaware
 
 
 Once you are receiving aircraft on your local map for a couple of minutes, you can link it to your account if you're into that: https://flightaware.com/adsb/piaware/claim
+If this does not work, use this URL and replace the feeder-id with the one from `journalctl -u piaware`
+```
+https://flightaware.com/adsb/piaware/claim/98395c99-xxxxxxxxx16e
+```
+
 
 See also: https://flightaware.com/adsb/piaware/install
 
