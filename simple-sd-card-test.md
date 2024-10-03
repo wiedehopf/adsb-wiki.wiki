@@ -5,7 +5,7 @@ time for i in {1..5}; do
   sudo dd if=/dev/urandom of=/run/testFile bs=1M count=50 status=none
   cp /run/testFile /tmp
   sync
-  sudo echo 3 > /proc/sys/vm/drop_caches
+  sudo tee /proc/sys/vm/drop_caches <<< "3" > /dev/null
   diff -s /run/testFile /tmp/testFile
 done
 ```
