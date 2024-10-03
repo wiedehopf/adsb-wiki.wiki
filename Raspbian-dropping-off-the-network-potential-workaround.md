@@ -1,3 +1,6 @@
+**This no longer applies in current Raspbian versions**
+
+
 There are several known issues that can cause dhcpcd to segfault.
 For whatever reason that will never make sense to me the service isn't configured to automatically restart after a segfault.
 
