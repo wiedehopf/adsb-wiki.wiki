@@ -32,6 +32,8 @@ So to reduce disk writes to the sd-card it's advisable to remove rsyslog as it's
 
  `sudo apt remove rsyslog -y`
 
+If your system is using a lot of memory, swap can also a lot of disk writes. To prevent that, you can use swap on zram: <https://github.com/wiedehopf/adsb-wiki/wiki/zram-swap>
+
 #### Using a different system like a laptop with Ubuntu or an pi24 image
 
 - The imaging part, booting the system and connecting via SSH is up to you in this case
@@ -199,13 +201,6 @@ Your SDR is already being used by readsb, the decoder, it can't be used by some 
 Instead configure a 'network mode' or 'network input' and point them at 127.0.0.1:30005 (host 127.0.0.1 is the address for the current computer, 30005 is the port for the beast protocol, if the feed client needs AVR use port 30002 instead).
 
 In case anything stops working, just rerun the install for the readsb decoder, i've designed the install script to fix common configuration errors with other feed clients.
-
-
-### Potential workaround losing network connectivity due to dhcpcd / wifi fix:
-* [[Raspbian dropping off the network potential workaround]]
-
-### Static IP address
-[[Static IP]]
 
 
 ### Pihole websites not working, fix:
