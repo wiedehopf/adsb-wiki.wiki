@@ -32,7 +32,7 @@ So to reduce disk writes to the sd-card it's advisable to remove rsyslog as it's
 
  `sudo apt remove rsyslog -y`
 
-If your system is using a lot of memory, swap can also a lot of disk writes. To prevent that, you can use swap on zram: <https://github.com/wiedehopf/adsb-wiki/wiki/zram-swap>
+If your system is using a lot of memory, swap can also cause a lot of disk writes. To prevent that, you can use swap on zram: <https://github.com/wiedehopf/adsb-wiki/wiki/zram-swap>
 
 #### Using a different system like a laptop with Ubuntu or an pi24 image
 
