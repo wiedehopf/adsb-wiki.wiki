@@ -20,3 +20,9 @@ sudo bash -c "$(wget -O - https://github.com/wiedehopf/adsb-scripts/raw/master/z
 sudo systemctl disable --now zram-swap
 sudo reboot
 ```
+
+
+Check usage:
+```
+zramctl
+```
