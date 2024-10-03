@@ -10,5 +10,5 @@ time for i in {1..5}; do
 done
 ```
 
-It should say that the files are identical 50 times.
+It should say that the files are identical 5 times.
 If the files differ your sd-card or much less likely your RPi is bad.
