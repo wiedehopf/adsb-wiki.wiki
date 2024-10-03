@@ -3,6 +3,11 @@
 - prevents swap from wearing out the sd-card
 - is faster than disk backed swap
 
+
+**How?**
+Instead of writing unused data in memory to disk like normal swap, that data is compressed and written to memory.
+This works surprisingly well as typically a lot of memory to be swapped out is compressable.
+
 **Install**
 ```
 sudo bash -c "$(wget -O - https://github.com/wiedehopf/adsb-scripts/raw/master/zram-swap-install.sh)"
