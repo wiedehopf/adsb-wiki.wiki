@@ -49,7 +49,7 @@ If your system is using a lot of memory, swap can also cause a lot of disk write
 
 
 - ISSUES? Try a reboot and try again if it's not working. (there can be permission issue with the SDR when librtlsdr was installed the first time on the system)
-- vor rtl-sdr v4 it's necessary to install a special driver package as described in section "Alternative Debian Package Installation Method": <https://www.rtl-sdr.com/V4/>
+- for rtl-sdr v4 it's necessary to install a special driver package as described in section "Alternative Debian Package Installation Method": <https://www.rtl-sdr.com/V4/>
 
 ### 2.1 Set location
 
