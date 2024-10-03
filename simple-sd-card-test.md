@@ -1,7 +1,7 @@
 Paste this on the console:
 
 ```sh
-for i in {1..50}; do
+time for i in {1..5}; do
   sudo dd if=/dev/urandom of=/run/testFile bs=1M count=50 status=none
   cp /run/testFile /tmp
   sync
