@@ -9,13 +9,12 @@
 See also the budget options which include antenna / coax / SDR in one package.
 
 ### Antenna choices:
-- https://www.amazon.com/ADSBexchange-5-5dBi-N-Type-Female-Antenna/dp/B089Q4BVCB
-- https://vinnant.sk/store/product/col10905-s
-- https://vinnant.sk/store?productlist-search=&productlist-sort=created-desc&productlist-categories=1090mhz&productlist-itemcount=20
+- https://vinnant.sk/store/page/1?productlist-search=&productlist-sort=created-desc&productlist-categories=1090mhz-ads-b&productlist-tags=&productlist-itemcount=20
 - https://dpdproductions.com/collections/aviation-base-mobile-antennas/products/ads-b-vertical-outdoor-base-antenna
-- https://shop.jetvision.de/epages/64807909.sf/en_GB/?ObjectID=903729
-- https://www.amazon.com/1090MHz-ADS-B-Antenna-66cm-26in/dp/B00WZL6WPO
 - https://store.airplanes.live/products/boris-the-spider-ads-b-antenna-kit
+- https://www.amazon.com/ADSBexchange-5-5dBi-N-Type-Female-Antenna/dp/B089Q4BVCB
+- https://www.amazon.com/1090MHz-ADS-B-Antenna-66cm-26in/dp/B00WZL6WPO
+- https://shop.jetvision.de/epages/64807909.sf/en_GB/?ObjectID=903729
 
 
 #### do it yourself antennas:
