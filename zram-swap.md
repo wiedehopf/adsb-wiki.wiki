@@ -13,6 +13,10 @@ This works surprisingly well as typically a lot of memory to be swapped out is c
 ```
 sudo bash -c "$(wget -O - https://github.com/wiedehopf/adsb-scripts/raw/master/zram-swap-install.sh)"
 ```
+Recommended, disable dphys-swapfile service on raspbian:
+```
+sudo systemctl disable dphys-swapfile.service
+```
 
 **Uninstall**
 
