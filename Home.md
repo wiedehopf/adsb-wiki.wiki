@@ -3,6 +3,8 @@ Welcome to adsb-wiki!
 
 * [[Raspbian-Lite:-ADS-B-receiver]] (main components can be used on any architecture, not only RPi)
 
+* [ premade image for ADS-B reception and sharing: http://adsb.im ] (https://adsb.im/)
+
 * [[wiedehopf's projects]]
 
 * [[Debug commands]]
