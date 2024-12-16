@@ -57,6 +57,9 @@ See also the budget options which include antenna / coax / SDR in one package.
 - Airspy mini: https://airspy.com/airspy-mini/
 - with the uputronics LNA mentioned above, airspy mini needs non default software: https://github.com/wiedehopf/airspy-conf
 
+### cheap LNA for 1090
+- https://aliexpress.com/item/1005006884342067.html
+
 ### LNA for 978 and 1090, good for use with the adsbexchange dual band antenna
 
 - https://gpio.com/collections/filtered-low-noise-amplifier/products/ads-b-dual-band-filtered-lna-978-mhz-1090-mhz
