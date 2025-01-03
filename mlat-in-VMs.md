@@ -20,10 +20,4 @@ esxcli system module set -m=vmkusb -e=FALSE
 
 ### Virtual Box
 
-```
-Changed the system chipset to ICH9
-Unchecked the Hardware Clock in UTC Time box (probably doesn’t matter)
-Set the USB controller to 3.0 (xHCI)
-```
-Source is this forum post:
-https://discussions.flightaware.com/t/mlat-on-virtualbox-success/77331
+- Set the USB controller to 3.0 (xHCI)
