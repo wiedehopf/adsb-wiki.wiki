@@ -13,3 +13,6 @@ RPi3 or rpi zero 2:
 
 rpi zero or rpi 1 / 2:
 - mostly out of luck
+
+VM:
+- see this: https://github.com/wiedehopf/adsb-wiki/wiki/mlat-in-VMs
