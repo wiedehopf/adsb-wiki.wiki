@@ -51,11 +51,18 @@ See also the budget options which include antenna / coax / SDR in one package.
 - unavailable: or here: https://www.rtl-sdr.com/product/rtl-sdr-blog-ads-b-triple-filtered-lna-bias-tee-powered/
 - OR filtered LNA from uputronics: https://store.uputronics.com/index.php?route=product/product&path=59&product_id=50
 - OR filtered LNA from uputronics, US shop: https://v3.airspy.us/product/upu-fp1090s/
+- OR sawbird filtered LNA: https://www.nooelec.com/store/sdr/sdr-addons/sawbird/sawbird-plus-adsb.html
 - requires enabling the biastee (https://github.com/wiedehopf/adsb-wiki/wiki/RTL-Bias-Tee)
 
 ### best performance for higher price
 - Airspy mini: https://airspy.com/airspy-mini/
-- with the uputronics LNA mentioned above, airspy mini needs non default software: https://github.com/wiedehopf/airspy-conf
+- Always combine with one of the filtered LNAs mentioned in the previous section
+- Airspy mini needs non default software: https://github.com/wiedehopf/airspy-conf (supported out of the box by adsb.im)
+- Note that the airspy mini has a current limit of 50 mA for the biastee, consider supplying the LNA via USB if that is supported
+
+### cavity filters for best performance or strong RF sources nearby
+- https://store.airplanes.live/products/lothars-ads-b-cavity-filter-1090-mhz
+- https://shop.sysmocom.de/1090-MHz-cavity-filter-for-Mode-S-ADS-B/cf1090-kt30
 
 ### cheap LNA for 1090
 - https://aliexpress.com/item/1005006884342067.html
@@ -81,6 +88,7 @@ combined and placed before the Y splitter ... into two rtl-sdr v3 or nesdr SDRs 
 - https://www.amazon.com/dp/B07WG4DW52 (or a different make of metal case that thermally connects to the board)
 
 ### RPi3 (probably overpriced, RPi4 might be cheaper)
+- rpi3 is not recommended, pi4 is simply more stable
 - CanaKit Raspberry Pi kit: https://www.amazon.com/CanaKit-Raspberry-Premium-Supply-Listed/dp/B01C6EQNNK
 
 ### software setup, see this page:
