@@ -145,9 +145,13 @@ sudo bash -c "$(wget -O - https://github.com/wiedehopf/adsb-scripts/raw/master/f
 
 Note that anything but armhf is not supported by fr24. (Unsupported: aarch64, x86_64 (amd64) .....)
 
-- Configuration using this command (not necessary when updating):
+- Signup using this command (DON'T SET receiver to DVB-T, use the settings below):
 ```
 sudo fr24feed --signup; sudo systemctl restart fr24feed
+```
+- Changing configuration using this command (DON'T SET receiver to DVB-T, use the settings below):
+```
+sudo fr24feed --reconfigure; sudo systemctl restart fr24feed
 ```
 
 - Choose settings as follows (if not mentioned, it's up to you to decide)
