@@ -30,3 +30,8 @@ Check usage:
 ```
 zramctl
 ```
+
+On Ubuntu it seems you need to install an extra package:
+```
+apt install linux-image-extra-virtual
+```
