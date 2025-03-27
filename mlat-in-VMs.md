@@ -1,6 +1,9 @@
 MLAT in virtual machines often doesn't work correctly due to the USB having too much latency.
 Possible solutions will be listed here:
 
+### all hypervisors
+
+- Pass the USB controller as a PCI device, this usually works better than passing a single USB device
 
 ### proxmox
 General portmapping, use the usb3=yes command line option or the USB3 checkbox:
