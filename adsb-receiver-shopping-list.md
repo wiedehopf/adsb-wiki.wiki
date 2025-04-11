@@ -14,8 +14,6 @@ See also the budget options which include antenna / coax / SDR in one package.
 - https://store.airplanes.live/products/boris-the-spider-ads-b-antenna-kit
 - https://www.amazon.com/ADSBexchange-5-5dBi-N-Type-Female-Antenna/dp/B089Q4BVCB
 - https://www.amazon.com/1090MHz-ADS-B-Antenna-66cm-26in/dp/B00WZL6WPO
-- https://shop.jetvision.de/epages/64807909.sf/en_GB/?ObjectID=903729
-
 
 #### do it yourself antennas:
 - Very good but not as easy to get right: https://www.mictronics.de/posts/G7RGQ-Antenna-1090MHz
