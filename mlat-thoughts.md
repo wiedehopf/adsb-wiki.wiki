@@ -66,3 +66,12 @@ the sync count for each peer tells you how many common ADS-B location message pa
 how much overlap there is between you so to say (in regards to ADS-B planes)
 how well you receive those ADS-B planes is also relevant obviously.
 if you only receive every 10th message from an ADS-B plane, syncing based on it will be unlikely.
+
+# More detailed explanation of how synchronization is done:
+
+2 receivers get same 2 ADS-B CPR messages from the same plane each. 
+each message on each receiver has a receiver timestamp according to the sample count.
+mlat-server will do the following:
+the CPR messages contain location, that is used to eliminate the message travel time to each receiver. 
+the first message travel time compensated timestamp is used to determine the offset between the sample clocks
+the difference in compensated timestamps between the 2 messages on each receiver is used to calculate the relative frequency of the 2 sample clocks.
