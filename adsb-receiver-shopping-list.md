@@ -65,11 +65,11 @@ See also the budget options which include antenna / coax / SDR in one package.
 ### cheap LNA for 1090
 - https://aliexpress.com/item/1005006884342067.html
 
-### LNA for 978 and 1090, good for use with the adsbexchange dual band antenna
+### LNA for 978 and 1090 combined
 
-- https://gpio.com/collections/filtered-low-noise-amplifier/products/ads-b-dual-band-filtered-lna-978-mhz-1090-mhz
+- https://www.nooelec.com/store/sawbird-plus-adsb.html?srsltid=AfmBOorAI9sBj0Zo6VvjRn4rLzmROd_jor1Z3Cp0gVUhkVM2pMqX_2Db
 
-combined and placed before the Y splitter ... into two rtl-sdr v3 or nesdr SDRs should provide good dual band reception.
+Some people use this even though they only use the 1090 part because it's a well performing filtered LNA for 1090.
 
 ### budget option: antenna + SDR (lower range)
 - https://www.amazon.co.uk/dp/B01GNGZAIG
