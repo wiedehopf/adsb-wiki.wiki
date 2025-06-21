@@ -30,7 +30,8 @@ See also the budget options which include antenna / coax / SDR in one package.
 - https://www.amazon.de/dp/B07S8V44VK
 
 ### USB rtl-sdr compatible receiver choices:
-- https://aliexpress.com/item/1005005466363998.html
+- https://aliexpress.com/item/1005005466363998.html (seems like a reliable seller but price has gone up a lot)
+- https://aliexpress.com/item/1005004832658212.html (possibly the same item, no reports yet)
 - https://store.airplanes.live/products/airplanes-liive-premium-1090-ads-b-filtered-sdr-with-pre-amp
 - https://www.amazon.com/ADSBexchange-com-RTL2832U-Antenna-Software-Industrial/dp/B09F2ND4R6
 - Blue FA pro stick from here: https://www.amazon.com/dp/B01M7REJJW
