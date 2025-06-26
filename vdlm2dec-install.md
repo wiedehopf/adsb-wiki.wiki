@@ -8,6 +8,14 @@ sudo bash /tmp/vdlm2dec-install.sh
 sudo reboot
 ```
 
+### Install for airspy
+
+```
+wget -nv -O /tmp/vdlm2dec-install.sh https://raw.githubusercontent.com/wiedehopf/adsb-scripts/master/vdlm2dec/install.sh
+sudo bash /tmp/vdlm2dec-install.sh airspy
+sudo reboot
+```
+
 ### Configuration
 ```
 sudo nano /etc/default/vdlm2dec
