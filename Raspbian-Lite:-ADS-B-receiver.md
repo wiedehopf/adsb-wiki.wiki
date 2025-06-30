@@ -138,12 +138,10 @@ https://github.com/wiedehopf/adsb-wiki/wiki/Dual-1090-978-setup
 
 - I'd recommend installing / updating fr24 like this without using their debian package:
 - (fr24feed package autoupdate has broken receivers on multiple occasions in the past, my install script only uses the binary from them and removes the autoupdater and scripting that is not necessary if you run a standalone decoder)
-- FR24 MLAT doesn't work on the raspberry pi, they recommend disabling it
+- FR24 ask users to disable MLAT when sending data to other aggregators, they don't give a reason and really there can't be at least a good reason.
 ```
 sudo bash -c "$(wget -O - https://github.com/wiedehopf/adsb-scripts/raw/master/fr24-nopackage.sh)"
 ```
-
-Note that anything but armhf is not supported by fr24. (Unsupported: aarch64, x86_64 (amd64) .....)
 
 - Signup using this command (DON'T SET receiver to DVB-T, use the settings below):
 ```
