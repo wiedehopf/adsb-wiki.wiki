@@ -79,8 +79,7 @@ https://github.com/wiedehopf/tar1090#tar1090
 
 - https://globe.adsb.lol/ https://github.com/adsblol/feed#bare-metal-install (don't do the docker stuff unless you're into that)
 - https://globe.airplanes.live/
-- https://globe.adsb.fi/
-- For a more comprehensive list of sites you can feed (and an image form alternative to this guide: https://adsb.im/home)
+- For a more comprehensive list of sites you can feed (and an image form alternative to this guide): https://adsb.im
 
 Should get you MLAT results on your local map if there are ModeS aircraft without ADS-B in your area and the coverage is sufficient.
 
