@@ -61,6 +61,9 @@ See also the budget options which include antenna / coax / SDR in one package.
 - Airspy mini needs non default software: https://github.com/wiedehopf/airspy-conf (supported out of the box by adsb.im)
 - Note that the airspy mini has a current limit of 50 mA for the biastee, consider supplying the LNA via USB if that is supported
 
+### saw filters to be placed before a filtered LNA or blue SDR when strong interference suspected
+- https://aliexpress.com/item/1005009056046195.html (be sure to select 1090)
+
 ### cavity filters for best performance or strong RF sources nearby
 - https://store.airplanes.live/products/lothars-ads-b-cavity-filter-1090-mhz
 - https://shop.sysmocom.de/1090-MHz-cavity-filter-for-Mode-S-ADS-B/cf1090-kt30
