@@ -1,7 +1,7 @@
-This assumes you already have tar1090 running on a linux and not in a container (like this: https://github.com/wiedehopf/adsb-wiki/wiki/Raspbian-Lite:-ADS-B-receiver)
-
 Note, if you don't mind vector tiles, this is probably a better experience and not (currently) outdated:
 https://github.com/wiedehopf/openfreemap_offline
+
+This assumes you already have tar1090 running on a linux and not in a container (like this: https://github.com/wiedehopf/adsb-wiki/wiki/Raspbian-Lite:-ADS-B-receiver)
 
 ## 1. Download the tiles (700 MB download, disk space required around 2 GB)
 ```
