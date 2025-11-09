@@ -59,6 +59,8 @@ See also the budget options which include antenna / coax / SDR in one package.
 - Always combine with one of the filtered LNAs mentioned in the previous section
 - Airspy mini needs non default software: https://github.com/wiedehopf/airspy-conf (supported out of the box by adsb.im)
 - Note that the airspy mini has a current limit of 50 mA for the biastee, consider supplying the LNA via USB if that is supported
+- modeS Beast has similar performance to the airspy + LNA combo but is WAY more expensive
+- planefinder radar stick did not perform anywhere near as good as the airspy, was even outperformed by an rtl-sdr with LNA + filter in that particular test. not worth the price also locks you into sending them data.
 
 ### saw filters to be placed before a filtered LNA or blue SDR when strong interference suspected
 - https://aliexpress.com/item/1005009056046195.html (be sure to select 1090)
