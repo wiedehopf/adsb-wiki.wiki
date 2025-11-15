@@ -3,10 +3,9 @@
 - antenna
 - coax
 - SDR / receiver
-- power supply
-- micro sd-card and a Raspberry Pi
-
-See also the budget options which include antenna / coax / SDR in one package.
+- micro sd-card
+- Raspberry Pi (pi4 is my recommendation, pi3 just seems less reliable, pi5 is overkill but works)
+- Raspberry Pi original power supply is recommended
 
 ### Antenna choices:
 - https://vinnant.sk/store/page/1?productlist-search=&productlist-sort=created-desc&productlist-categories=1090mhz-ads-b&productlist-tags=&productlist-itemcount=20
