@@ -92,5 +92,6 @@ Some people use this even though they only use the 1090 part because it's a well
 - CanaKit Raspberry Pi kit: https://www.amazon.com/CanaKit-Raspberry-Premium-Supply-Listed/dp/B01C6EQNNK
 
 ### software setup, see this page:
+- http://adsb.im/ (premade image, simple configuration via webinterface)
 - https://github.com/wiedehopf/adsb-wiki/wiki/Raspbian-Lite:-ADS-B-receiver
 
