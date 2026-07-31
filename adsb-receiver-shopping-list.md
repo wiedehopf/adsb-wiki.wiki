@@ -12,7 +12,6 @@
 - https://dpdproductions.com/collections/aviation-base-mobile-antennas/products/ads-b-vertical-outdoor-base-antenna
 - https://store.airplanes.live/products/boris-the-spider-ads-b-antenna-kit
 - https://www.amazon.com/ADSBexchange-5-5dBi-N-Type-Female-Antenna/dp/B089Q4BVCB
-- https://www.amazon.com/1090MHz-ADS-B-Antenna-66cm-26in/dp/B00WZL6WPO
 - https://aliexpress.com/item/1005007956858405.html (aliexpress caution applies, should be fine)
 
 #### do it yourself antennas:
