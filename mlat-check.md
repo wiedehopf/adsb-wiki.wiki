@@ -11,6 +11,15 @@ RPi3 or rpi zero 2:
 - easily overloaded, test if feeding only 1 or 2 aggregators fixes the MLAT issue
 - when using docker: disable healtchecks
 
+- try reducing the CPU frequency:
+```
+# add to /boot/firmware/config.txt and reboot
+# Limit frequencies
+arm_freq=800
+core_freq=250
+over_voltage=-4
+```
+
 rpi zero or rpi 1 / 2:
 - mostly out of luck
 
